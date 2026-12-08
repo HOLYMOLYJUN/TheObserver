@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bootstrapped": true,
-  "lastRunAt": "2026-12-07T21:26:37.875Z",
+  "lastRunAt": "2026-12-08T08:49:31.274Z",
   "postings": {
     "saramin:55011323": {
       "firstSeen": "2026-09-11T12:37:20.776Z",
@@ -182,6 +182,11 @@
       "firstSeen": "2026-12-04T11:49:47.224Z",
       "company": "에이치에스소프트(주)",
       "title": "B2B 사업개발(BD) 콜센터 경력직 모집"
+    },
+    "saramin:55786167": {
+      "firstSeen": "2026-12-08T08:49:31.273Z",
+      "company": "(주)에스위너스",
+      "title": "물류 IoT 솔루션 기술 영업 담당자 신입 채용"
     }
   }
 }

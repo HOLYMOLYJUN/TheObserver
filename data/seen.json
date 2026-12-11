@@ -1,18 +1,8 @@
 {
   "version": 1,
   "bootstrapped": true,
-  "lastRunAt": "2026-12-10T11:46:25.028Z",
+  "lastRunAt": "2026-12-11T01:00:41.270Z",
   "postings": {
-    "saramin:55011323": {
-      "firstSeen": "2026-09-11T12:37:20.776Z",
-      "company": "에이치에스소프트(주)",
-      "title": "AI 개발자 채용"
-    },
-    "saramin:55011411": {
-      "firstSeen": "2026-09-11T12:37:20.776Z",
-      "company": "에이치에스소프트(주)",
-      "title": "빅데이터 플랫폼 개발 프로젝트 PM (기술 리드 겸임)"
-    },
     "saramin:55049313": {
       "firstSeen": "2026-09-16T01:57:27.209Z",
       "company": "(주)씨넷",

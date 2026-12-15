@@ -1,23 +1,8 @@
 {
   "version": 1,
   "bootstrapped": true,
-  "lastRunAt": "2026-12-15T04:27:18.626Z",
+  "lastRunAt": "2026-12-15T17:16:33.893Z",
   "postings": {
-    "saramin:55054593": {
-      "firstSeen": "2026-09-16T13:07:12.858Z",
-      "company": "(주)에스위너스",
-      "title": "물류 IoT 솔루션 기술 영업 담당자 채용"
-    },
-    "saramin:55054661": {
-      "firstSeen": "2026-09-16T13:07:12.858Z",
-      "company": "(주)에스위너스",
-      "title": "IoT 기반 펌웨어(F/W) 개발자 채용"
-    },
-    "saramin:55054746": {
-      "firstSeen": "2026-09-16T13:07:12.858Z",
-      "company": "(주)에스위너스",
-      "title": "IoT 기반 펌웨어(F/W) 신입 개발자 채용"
-    },
     "saramin:55092683": {
       "firstSeen": "2026-09-21T14:48:08.690Z",
       "company": "(주)씨넷",
